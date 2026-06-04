@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|c:\\users\\pc\\desktop\\nguyenkhacduong\\windowsformsapp2\\windowsformsapp2\\dal\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:dal\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\bll\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:bll\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\gui\\thuthuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:gui\\thuthuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\gui\\sinhvienform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:gui\\sinhvienform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\gui\\sinhvienform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:gui\\sinhvienform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\dal\\models\\sachdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:dal\\models\\sachdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\gui\\sinhvienform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:gui\\sinhvienform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\gui\\thuthuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:gui\\thuthuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\gui\\thuthuform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:gui\\thuthuform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\gui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:gui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\dal\\models\\phieumuonviewrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:dal\\models\\phieumuonviewrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\dal\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:dal\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\gui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:gui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\gui\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:gui\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\gui\\thuthuform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{2F36089B-3DEE-42E9-9CC4-860579EAE6D5}|WindowsFormsApp2.csproj|solutionrelative:gui\\thuthuform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ThuThuForm.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\ThuThuForm.cs",
+              "RelativeDocumentMoniker": "GUI\\ThuThuForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\ThuThuForm.cs",
+              "RelativeToolTip": "GUI\\ThuThuForm.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAAKUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T06:11:11.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SqlConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\DAL\\SqlConnectionFactory.cs",
+              "RelativeDocumentMoniker": "DAL\\SqlConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\DAL\\SqlConnectionFactory.cs",
+              "RelativeToolTip": "DAL\\SqlConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T09:51:37.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SinhVienForm.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\SinhVienForm.cs",
+              "RelativeDocumentMoniker": "GUI\\SinhVienForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\SinhVienForm.cs",
+              "RelativeToolTip": "GUI\\SinhVienForm.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswCQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T06:56:08.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SinhVienForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\SinhVienForm.cs",
+              "RelativeDocumentMoniker": "GUI\\SinhVienForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\SinhVienForm.cs [Design]",
+              "RelativeToolTip": "GUI\\SinhVienForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:00:03.357Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\BLL\\AuthService.cs",
+              "RelativeDocumentMoniker": "BLL\\AuthService.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\BLL\\AuthService.cs",
+              "RelativeToolTip": "BLL\\AuthService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAApwD4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:31:02.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "GUI\\LoginForm.Designer.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\LoginForm.Designer.cs",
+              "RelativeToolTip": "GUI\\LoginForm.Designer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAIwHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T03:27:26.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\LoginForm.cs",
+              "RelativeDocumentMoniker": "GUI\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\LoginForm.cs [Design]",
+              "RelativeToolTip": "GUI\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:22:29.503Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ThuThuForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\ThuThuForm.Designer.cs",
+              "RelativeDocumentMoniker": "GUI\\ThuThuForm.Designer.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\ThuThuForm.Designer.cs",
+              "RelativeToolTip": "GUI\\ThuThuForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T06:51:53.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ThuThuForm.resx",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\ThuThuForm.resx",
+              "RelativeDocumentMoniker": "GUI\\ThuThuForm.resx",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\ThuThuForm.resx",
+              "RelativeToolTip": "GUI\\ThuThuForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-28T06:51:54.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SinhVienForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\SinhVienForm.Designer.cs",
+              "RelativeDocumentMoniker": "GUI\\SinhVienForm.Designer.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\SinhVienForm.Designer.cs",
+              "RelativeToolTip": "GUI\\SinhVienForm.Designer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwFUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:31:30.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\LoginForm.cs",
+              "RelativeDocumentMoniker": "GUI\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\LoginForm.cs",
+              "RelativeToolTip": "GUI\\LoginForm.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T07:08:00.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SachDto.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\DAL\\Models\\SachDto.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\SachDto.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\DAL\\Models\\SachDto.cs",
+              "RelativeToolTip": "DAL\\Models\\SachDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T07:06:41.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Db.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\DAL\\Db.cs",
+              "RelativeDocumentMoniker": "DAL\\Db.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\DAL\\Db.cs",
+              "RelativeToolTip": "DAL\\Db.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T01:02:42.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PhieuMuonViewRow.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\DAL\\Models\\PhieuMuonViewRow.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\PhieuMuonViewRow.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\DAL\\Models\\PhieuMuonViewRow.cs",
+              "RelativeToolTip": "DAL\\Models\\PhieuMuonViewRow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T02:15:23.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ThuThuForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\ThuThuForm.cs",
+              "RelativeDocumentMoniker": "GUI\\ThuThuForm.cs",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\GUI\\ThuThuForm.cs [Design]",
+              "RelativeToolTip": "GUI\\ThuThuForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T00:59:42.269Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\PC\\Desktop\\NguyenKhacDuong\\WindowsFormsApp2\\WindowsFormsApp2\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-23T08:25:51.392Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
